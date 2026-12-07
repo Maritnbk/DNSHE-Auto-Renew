@@ -2,8 +2,7 @@ name: DNSHE Domain Auto Renew
 
 on:
   schedule:
-    # 每月 1 日 UTC 11:23，即北京时间 19:23
-    - cron: '23 11 1 * *'
+    - cron: '23 16 1 * *'
   workflow_dispatch: # 保留手动触发按钮，方便测试
 
 # 同一时间只跑一个，避免手动触发与定时任务撞车导致重复续期
